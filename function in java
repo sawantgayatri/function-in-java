@@ -1,0 +1,21 @@
+public class MethodExample {
+
+  // This is a static method named 'addNumbers' that takes two integers 
+  // as parameters and returns their sum (an integer).
+  public static int addNumbers(int num1, int num2) {
+    int sum = num1 + num2;
+    return sum; // Returns the result to the caller
+  }
+
+  // The main method is the entry point of the Java application.
+  public static void main(String[] args) {
+    int x = 5;
+    int y = 10;
+    
+    // Call the 'addNumbers' method and store the result in a variable
+    int result = addNumbers(x, y); 
+    
+    // Print the result to the console
+    System.out.println("The sum of " + x + " and " + y + " is: " + result); 
+  }
+}
